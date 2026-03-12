@@ -1,0 +1,28 @@
+# Python / Environment
+venv/
+.venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Project Specific Large Files
+*.avi
+*.mp4
+*.pt
+*.jpg
+*.jpeg
+latest_frame.jpg
+latest_frame_J1.jpg
+dummy_traffic.avi
+yolov8n.pt
+
+# Logs and Stats
+*.log
+traffic_stats.json
+flake8*.txt
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini

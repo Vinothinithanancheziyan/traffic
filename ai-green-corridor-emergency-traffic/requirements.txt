@@ -1,0 +1,14 @@
+# AI / Computer Vision
+opencv-python
+ultralytics
+torch
+torchvision
+
+# Data / Backend
+paho-mqtt
+pyyaml
+
+# Dashboard
+streamlit
+pandas
+numpy

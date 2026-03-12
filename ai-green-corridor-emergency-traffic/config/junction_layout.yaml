@@ -1,0 +1,20 @@
+# Definition of City Junctions
+
+junctions:
+  J1:
+    lat: 40.7128
+    lon: -74.0060
+    lanes: 3
+    connected_to: ["J2", "J4"]
+    
+  J2:
+    lat: 40.7138
+    lon: -74.0070
+    lanes: 4
+    connected_to: ["J1", "J3"]
+    
+  J3:
+    lat: 40.7148
+    lon: -74.0080
+    lanes: 3
+    connected_to: ["J2", "J5"]

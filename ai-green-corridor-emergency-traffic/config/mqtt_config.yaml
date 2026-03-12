@@ -1,0 +1,7 @@
+broker_url: "localhost"
+port: 1883
+keepalive: 60
+
+topics:
+  telemetry: "traffic/+/stats"
+  command: "traffic/+/signal"
